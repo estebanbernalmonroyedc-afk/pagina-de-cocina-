@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agregar receta</title>
+
+    <link rel="shortcut icon" href="../img/logoRecetas.jpg">
+    <link rel="stylesheet" href="../css/login.css">
+</head>
+
+<body>
+
+<!-- ENCABEZADO -->
+<header>
+    <nav class="navbar">
+        <h1 class="titulo">INGRESA TU RECETA</h1>
+    </nav>
+</header>
+
+<!-- CONTENIDO -->
+<main class="container">
+
+    <section class="login-box">
+        <h2>Comparte tu receta</h2>
+        <p class="descripcion">
+            Completa tus datos para comenzar a publicar tu receta en Mundo Recetas.
+        </p>
+
+        <form id="recetaForm">
+
+            <label>Nombre del autor</label>
+            <input type="text" id="autor" required>
+
+            <label>Correo electrónico</label>
+            <input type="email" id="email" required>
+
+            <label>Nombre de la receta</label>
+            <input type="text" id="nombreReceta" required>
+
+            <button type="submit">Continuar</button>
+
+        </form>
+
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2025 Recetario Casero | Todos los derechos reservados</p>
+</footer>
+
+<script src="../js/login.js"></script>
+
+</body>
+</html>

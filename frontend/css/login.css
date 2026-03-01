@@ -1,0 +1,110 @@
+/* ===== BASE (igual que tus recetas) ===== */
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #fafafa;
+    margin: 0;
+}
+
+/* HEADER */
+header {
+    background-color: rgb(42, 183, 210);
+    color: white;
+    padding: 15px 0;
+    text-align: center;
+    font-style: italic;
+}
+
+.titulo {
+    font-size: 2rem;
+    letter-spacing: 2px;
+}
+
+/* CONTENEDOR */
+.container {
+    width: 75%;
+    max-width: 900px;
+    margin: 40px auto;
+}
+
+/* LOGIN BOX */
+.login-box {
+    background: white;
+    padding: 40px;
+    max-width: 400px;
+    margin: auto;
+    box-shadow: 0px 2px 8px rgba(0,0,0,0.08);
+    border-radius: 10px;
+}
+
+.login-box h2 {
+    text-align: center;
+    color: rgb(136, 58, 102);
+}
+
+/* FORM */
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin-top: 15px;
+    font-weight: bold;
+    color: #444;
+}
+
+input {
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+/* BOTÓN */
+button {
+    margin-top: 25px;
+    padding: 10px;
+    border: none;
+    background-color: rgb(136, 58, 102);
+    color: white;
+    font-size: 1rem;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: rgb(100, 40, 80);
+}
+
+/* TEXTO REGISTRO */
+.registro {
+    text-align: center;
+    margin-top: 15px;
+}
+
+.registro a {
+    color: rgb(42, 183, 210);
+    text-decoration: none;
+}
+
+.registro a:hover {
+    text-decoration: underline;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: rgb(175, 175, 175);
+    color: rgb(136, 58, 102);
+    font-weight: bold;
+    margin-top: 40px;
+}
+
+.descripcion {
+    text-align: center;
+    color: #555;
+    margin-bottom: 20px;
+    font-size: 0.95rem;
+}

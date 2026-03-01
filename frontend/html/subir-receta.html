@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Publicar receta</title>
+
+    <link rel="shortcut icon" href="../img/logoRecetas.jpg">
+    <link rel="stylesheet" href="../css/subir-receta.css">
+</head>
+
+<body>
+
+<!-- ENCABEZADO -->
+<header>
+    <nav class="navbar">
+        <h1 class="titulo">PUBLICA TU RECETA</h1>
+    </nav>
+</header>
+
+<!-- CONTENIDO -->
+<main class="container">
+
+    <section class="form-receta">
+
+        <h2>Nueva receta</h2>
+
+        <form id="recetaCompleta">
+
+            <label>Título de la receta</label>
+            <input type="text" required>
+
+            <label>Imagen de la receta</label>
+            <input type="file" accept="image/*">
+
+            <label>Descripción breve</label>
+            <textarea rows="3" required></textarea>
+
+            <label>Ingredientes (uno por línea)</label>
+            <textarea rows="6" placeholder="Ejemplo:
+2 huevos
+1 taza de harina
+Sal al gusto" required></textarea>
+
+            <label>Preparación</label>
+            <textarea rows="8" required></textarea>
+
+            <label>Consejo del chef (opcional)</label>
+            <textarea rows="3"></textarea>
+
+            <button type="submit">Publicar receta</button>
+
+        </form>
+
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2025 Recetario Casero | Todos los derechos reservados</p>
+</footer>
+
+</body>
+</html>
